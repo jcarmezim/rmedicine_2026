@@ -1,2 +1,7 @@
-# rmedicine_2026
-REDCapDM: Managing REDCap Data
+# REDCapDM: Managing REDCap Data
+
+REDCap (Research Electronic Data Capture) is widely used in clinical research for data collection, but preparing REDCap exports for statistical analysis often requires a laborious and a time-consuming task. The R package REDCapDM was introduced at R/Medicine 2023 to streamline this process by providing tools for data import, transformation, query generation, and query follow-up. Since then, the package has been formally published in BMC Medical Research Methodology (https://doi.org/10.1186/s12874-024-02178-6) and has undergone a substantial redesign.
+
+The most notable change in this release is a redesigned data transformation pipeline. Previously handled by a single function, the workflow has now been divided into a step-by-step process. This allows users to apply each transformation independently, inspect intermediate results at every stage, and transparently track how REDCap exported data are converted into analysis-ready datasets. The new design also makes it easier to customize the pipeline to accommodate different REDCap project structures. This release also includes improved error handling with more informative messages and resolving previous inconsistencies.
+
+These updates make REDCapDM a more robust, flexible, and transparent tool for preparing analysis-ready REDCap data within reproducible R workflows, supporting both researchers and developers working with clinical data. The package is available on CRAN and actively developed on GitHub.
